@@ -383,11 +383,8 @@ pub async fn run() -> Result<(), crate::ui::runtime::PlatformError> {
     };
     app.set_filename_format(filename_format.clone());
     app.set_filename_preview(downloader::filename_preview(&filename_format));
-    let folder_name_format = if settings.folder_name_format.trim().is_empty() {
-        "{handle}".to_owned()
-    } else {
-        settings.folder_name_format.clone()
-    };
+    // An empty folder name format is kept as-is: it means "no account subfolder".
+    let folder_name_format = settings.folder_name_format.clone();
     app.set_folder_name_format(folder_name_format.clone());
     app.set_folder_name_preview(downloader::folder_name_preview(&folder_name_format));
     app.set_output_dir(

@@ -3078,7 +3078,12 @@ pub fn folder_name_preview(template: &str) -> String {
         author_name: "Elon Musk".into(),
         ..MediaCandidate::default()
     };
-    render_folder_name_with_date(template, &sample, "20250620")
+    let rendered = render_folder_name_with_date(template, &sample, "20250620");
+    if rendered.is_empty() {
+        "(no subfolder — saved directly in the download folder)".to_owned()
+    } else {
+        rendered
+    }
 }
 
 fn render_folder_name(template: &str, item: &MediaCandidate) -> String {
@@ -3086,12 +3091,12 @@ fn render_folder_name(template: &str, item: &MediaCandidate) -> String {
     render_folder_name_with_date(template, item, &date)
 }
 
+/// An empty (or whitespace-only) template means "no account subfolder": media
+/// is saved directly into the output directory.
 fn render_folder_name_with_date(template: &str, item: &MediaCandidate, date: &str) -> String {
-    let template = if template.trim().is_empty() {
-        "{handle}"
-    } else {
-        template
-    };
+    if template.trim().is_empty() {
+        return String::new();
+    }
     let handle = item.username.trim().trim_start_matches('@');
     let display_name = if item.author_name.trim().is_empty() {
         handle
@@ -3263,6 +3268,22 @@ fn set_transfer_detail(ui: crate::ui::runtime::Weak<AppWindow>, detail: String) 
 #[cfg(test)]
 mod quality_tests {
     use super::*;
+    #[test]
+    fn empty_folder_template_saves_directly_into_output_dir() {
+        let item = MediaCandidate {
+            username: "@someone".into(),
+            author_name: "Some One".into(),
+            ..MediaCandidate::default()
+        };
+        assert_eq!(render_folder_name_with_date("", &item, "20250620"), "");
+        assert_eq!(render_folder_name_with_date("   ", &item, "20250620"), "");
+        assert_eq!(
+            render_folder_name_with_date("{handle}", &item, "20250620"),
+            "someone"
+        );
+        assert!(folder_name_preview("").contains("no subfolder"));
+        assert_eq!(folder_name_preview("{handle}"), "elonmusk");
+    }
     #[test]
     fn download_details_do_not_present_partial_known_sizes_as_the_batch_total() {
         let mut metrics = BatchMetrics {

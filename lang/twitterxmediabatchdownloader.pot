@@ -274,6 +274,9 @@ msgstr ""
 msgid "Folder name tokens: {handle} (author handle), {name} (display name), and {date} (download date in YYYYMMDD format)."
 msgstr ""
 
+msgid "Leave empty to save media directly into the download folder without an account subfolder."
+msgstr ""
+
 msgid "Downloaded media filename format"
 msgstr ""
 

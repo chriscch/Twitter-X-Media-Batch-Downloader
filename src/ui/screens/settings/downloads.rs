@@ -341,6 +341,7 @@ impl Desktop {
             }});}
             if changed{if folder{app.set_folder_name_format(value);}else{app.set_filename_format(value);}app.invoke_settings_changed();}
             this.setting_caption(ui,if folder{"Folder name tokens: {handle} (author handle), {name} (display name), and {date} (download date in YYYYMMDD format)."}else{"Post date/time use UTC. Date uses the download date. Unknown post dates use unknown. The extension is added automatically."});
+            if folder{this.setting_caption(ui,"Leave empty to save media directly into the download folder without an account subfolder.");}
             let (rect,_)=ui.allocate_exact_size(Vec2::new(ui.available_width(),52.0),egui::Sense::hover());let colors=this.colors(ui);
             ui.painter().rect_filled(rect,6,colors.surface);ui.painter().rect_stroke(rect,6,egui::Stroke::new(1.0,colors.border),egui::StrokeKind::Inside);
             this.history_text(ui,egui::Rect::from_min_size(rect.min+Vec2::new(10.0,6.0),Vec2::new(rect.width()-20.0,16.0)),this.tr("Preview"),10.0,true,colors.secondary);
