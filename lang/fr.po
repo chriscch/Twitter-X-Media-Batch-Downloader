@@ -1,0 +1,1662 @@
+msgid ""
+msgstr "Project-Id-Version: twitterxmediabatchdownloader 6.0.5\nLanguage: fr\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Ready for an X/Twitter URL."
+msgstr "Prêt pour une URL X/Twitter."
+
+msgid "Home"
+msgstr "Page d'accueil"
+
+msgid "Settings"
+msgstr "Paramètres"
+
+msgid "Theme"
+msgstr "Thème"
+
+msgid "System"
+msgstr "Système"
+
+msgid "Dark"
+msgstr "Foncé"
+
+msgid "Light"
+msgstr "Clair"
+
+msgid "Palette"
+msgstr "Palette"
+
+msgid "Teal"
+msgstr "Turquoise"
+
+msgid "Green"
+msgstr "Vert"
+
+msgid "Purple"
+msgstr "Violet"
+
+msgid "Slate"
+msgstr "Ardoise"
+
+msgid "Red"
+msgstr "Rouge"
+
+msgid "Orange"
+msgstr "Orange"
+
+msgid "Amber"
+msgstr "Ambre"
+
+msgid "Emerald"
+msgstr "Émeraude"
+
+msgid "Cyan"
+msgstr "Cyan"
+
+msgid "Sky"
+msgstr "Ciel"
+
+msgid "Blue"
+msgstr "Bleu"
+
+msgid "Indigo"
+msgstr "Indigo"
+
+msgid "Violet"
+msgstr "Violet"
+
+msgid "Rose"
+msgstr "Rose"
+
+msgid "Pink"
+msgstr "Rose"
+
+msgid "Saved"
+msgstr "Enregistré"
+
+msgid "Text"
+msgstr "Texte"
+
+msgid "Reset"
+msgstr "Réinitialiser"
+
+msgid "Save"
+msgstr "Sauvegarder"
+
+msgid "About"
+msgstr "À propos"
+
+msgid "Twitter/X Media Batch Downloader"
+msgstr "Twitter/X Media Batch Downloader"
+
+msgid "Version {}"
+msgstr "Version {}"
+
+msgid "Downloads original-quality images and videos from Twitter/X accounts."
+msgstr "Télécharge des images et des vidéos en qualité originale depuis les comptes Twitter/X."
+
+msgid "Export JSON"
+msgstr "Exporter JSON"
+
+msgid "Search X/Twitter media URL"
+msgstr "Rechercher l'URL du média X/Twitter"
+
+msgid "Search and extract"
+msgstr "Rechercher et extraire"
+
+msgid "Continue"
+msgstr "Continuer"
+
+msgid "Download all"
+msgstr "Tout télécharger"
+
+msgid "Open folder"
+msgstr "Ouvrir le dossier"
+
+msgid "SETTINGS"
+msgstr "PARAMÈTRES"
+
+msgid "General"
+msgstr "Général"
+
+msgid "Cookies"
+msgstr "Cookies"
+
+msgid "Downloads"
+msgstr "Téléchargements"
+
+msgid "Storage"
+msgstr "Stockage"
+
+msgid "Display language"
+msgstr "Afficher la langue."
+
+msgid "System language"
+msgstr "Langue du système"
+
+msgid "English"
+msgstr "Anglais"
+
+msgid "Indonesian"
+msgstr "Indonésien"
+
+msgid "Spanish"
+msgstr "Espagnol"
+
+msgid "French"
+msgstr "Français"
+
+msgid "German"
+msgstr "Allemand"
+
+msgid "Portuguese"
+msgstr "Portugais"
+
+msgid "Turkish"
+msgstr "Turc"
+
+msgid "Simplified Chinese"
+msgstr "Chinois simplifié"
+
+msgid "Renderer"
+msgstr "Rendu"
+
+msgid "Restart required. Your current renderer is still active."
+msgstr "Redémarrage requis. Votre rendu actuel est toujours actif."
+
+msgid "GPU — WGPU"
+msgstr "GPU — WGPU"
+
+msgid "GPU mode is unavailable in this build."
+msgstr "Le mode GPU n'est pas disponible dans cette version."
+
+msgid "X/Twitter authentication"
+msgstr "Authentification X/Twitter"
+
+msgid "auth_token (required)"
+msgstr "auth_token (obligatoire)"
+
+msgid "Add auth_token in Settings to search"
+msgstr "Ajoutez un auth_token dans les paramètres pour rechercher"
+
+msgid "Add auth_token in Settings to fetch"
+msgstr "Ajoutez un auth_token dans les paramètres pour récupérer"
+
+msgid "Add auth_token in Settings to update accounts"
+msgstr "Ajoutez un auth_token dans les paramètres pour mettre à jour les comptes"
+
+msgid "click here"
+msgstr "cliquez ici"
+
+msgid "An X auth_token is required before extraction."
+msgstr "Un auth_token X est requis avant l’extraction."
+
+msgid "X auth_token"
+msgstr "X auth_token"
+
+msgid "Clear"
+msgstr "Réinitialiser"
+
+msgid "Extraction defaults"
+msgstr "Valeurs par défaut d'extraction"
+
+msgid "All media"
+msgstr "Tous médias"
+
+msgid "Videos"
+msgstr "Vidéos"
+
+msgid "Retweets"
+msgstr "Retweets"
+
+msgid "Choose whether xtractor skips or includes reposts."
+msgstr "Choisissez si xtracteur saute ou inclut des reposts."
+
+msgid "Skip"
+msgstr "Ignorer"
+
+msgid "Include"
+msgstr "Inclure"
+
+msgid "Original"
+msgstr "Original"
+
+msgid "Exclude videos"
+msgstr "Exclure les vidéos"
+
+msgid "Download folder"
+msgstr "Dossier de téléchargement"
+
+msgid "Browse"
+msgstr "Parcourir"
+
+msgid "Open"
+msgstr "Ouvert"
+
+msgid "History"
+msgstr "Historique"
+
+msgid "Clear history"
+msgstr "Effacer l’historique"
+
+msgid "Fetches"
+msgstr "Récupérations"
+
+msgid "{} media"
+msgstr "{} médias"
+
+msgid "Video"
+msgstr "Vidéo"
+
+msgid "Preview unavailable"
+msgstr "Aperçu indisponible"
+
+msgid "Close preview"
+msgstr "Fermer l’aperçu"
+
+msgid "Download file"
+msgstr "Télécharger le fichier"
+
+msgid "View"
+msgstr "Afficher"
+
+msgid "Open post"
+msgstr "Ouvrir la publication"
+
+msgid "Cancel operation"
+msgstr "Annuler l’opération"
+
+msgid "Media quality"
+msgstr "Qualité du média"
+
+msgid "Video quality"
+msgstr "Qualité vidéo"
+
+msgid "Highest"
+msgstr "La plus élevée"
+
+msgid "Lowest"
+msgstr "La plus basse"
+
+msgid "Image size"
+msgstr "Taille de l’image"
+
+msgid "Large"
+msgstr "Grande"
+
+msgid "Medium"
+msgstr "Moyenne"
+
+msgid "Small"
+msgstr "Petite"
+
+msgid "Filename format"
+msgstr "Format du nom de fichier"
+
+msgid "Folder name format"
+msgstr "Format du nom de dossier"
+
+msgid "Folder name tokens: {handle} (author handle), {name} (display name), and {date} (download date in YYYYMMDD format)."
+msgstr "Variables du nom de dossier : {handle} (identifiant), {name} (nom affiché) et {date} (date de téléchargement au format YYYYMMDD)."
+
+msgid "Downloaded media filename format"
+msgstr "Format du nom des fichiers média téléchargés"
+
+msgid "Preview"
+msgstr "Aperçu"
+
+
+msgid "Drop any X (Twitter) username or link — grab all the media."
+msgstr "Collez un nom d’utilisateur ou un lien X (Twitter) — récupérez tous les médias."
+
+msgid "Paste from clipboard"
+msgstr "Coller depuis le presse-papiers"
+
+msgid "posts"
+msgstr "publications"
+
+msgid "following"
+msgstr "abonnements"
+
+msgid "followers"
+msgstr "abonnés"
+
+msgid "media"
+msgstr "médias"
+
+msgid "All"
+msgstr "Tout"
+
+msgid "Image"
+msgstr "Image"
+
+msgid "GIF"
+msgstr "GIF"
+
+msgid "Failed"
+msgstr "Échec"
+
+msgid "Nothing in this filter."
+msgstr "Aucun média dans ce filtre."
+
+msgid "Media preview"
+msgstr "Aperçu du média"
+
+msgid "Replies"
+msgstr "Réponses"
+
+msgid "Reposts"
+msgstr "Republications"
+
+msgid "Likes"
+msgstr "J’aime"
+
+msgid "Views"
+msgstr "Vues"
+
+msgid "via {}"
+msgstr "via {}"
+
+msgid "Download {}"
+msgstr "Télécharger {}"
+
+msgid "Play"
+msgstr "Lire"
+
+msgid "Pause"
+msgstr "Pause"
+
+msgid "Playback position"
+msgstr "Position de lecture"
+
+msgid "Looping GIF"
+msgstr "GIF en boucle"
+
+msgid "Mute"
+msgstr "Couper le son"
+
+msgid "Unmute"
+msgstr "Activer le son"
+
+msgid "Volume"
+msgstr "Volume"
+
+msgid "Video playback failed."
+msgstr "Échec de lecture de la vidéo."
+
+msgid "Try again"
+msgstr "Réessayer"
+
+msgid "Import history JSON"
+msgstr "Importer le JSON de l’historique"
+
+msgid "Remove from history"
+msgstr "Retirer de l’historique"
+
+msgid "Search accounts…"
+msgstr "Rechercher des comptes…"
+
+msgid "Clear search"
+msgstr "Effacer la recherche"
+
+msgid "No accounts fetched yet."
+msgstr "Aucun compte consulté pour le moment."
+
+msgid "No accounts match “{}”."
+msgstr "Aucun compte ne correspond à « {} »."
+
+msgid "Remove {} from history?"
+msgstr "Retirer {} de l’historique ?"
+
+msgid "The history records will be removed. Downloaded files will remain in your folder."
+msgstr "Les entrées de l’historique seront supprimées. Les fichiers téléchargés resteront dans votre dossier."
+
+msgid "Remove"
+msgstr "Retirer"
+
+msgid "Just now"
+msgstr "À l’instant"
+
+msgid "{} minutes ago"
+msgstr "Il y a {} minutes"
+
+msgid "{} hours ago"
+msgstr "Il y a {} heures"
+
+msgid "{} days ago"
+msgstr "Il y a {} jours"
+
+msgid "History JSON exported."
+msgstr "JSON de l’historique exporté."
+
+msgid "Could not export history JSON."
+msgstr "Impossible d’exporter le JSON de l’historique."
+
+msgid "No valid history entries found in this JSON."
+msgstr "Aucune entrée valide trouvée dans ce JSON."
+
+msgid "Back"
+msgstr "Retour"
+
+msgid "Avatar size"
+msgstr "Taille de l’avatar"
+
+msgid "Banner size"
+msgstr "Taille de la bannière"
+
+msgid "Bigger"
+msgstr "Plus grand"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Download avatar"
+msgstr "Télécharger l’avatar"
+
+msgid "Download banner"
+msgstr "Télécharger la bannière"
+
+msgid "Auto Convert GIF"
+msgstr "Convertir les GIF automatiquement"
+
+msgid "Concurrent downloads"
+msgstr "Téléchargements simultanés"
+
+msgid "Save X GIF videos as animated .gif files using FFmpeg."
+msgstr "Enregistrer les vidéos GIF de X en fichiers GIF animés avec FFmpeg."
+
+msgid "Download images"
+msgstr "Télécharger les images"
+
+msgid "Download videos"
+msgstr "Télécharger les vidéos"
+
+msgid "Download GIFs"
+msgstr "Télécharger les GIF"
+
+msgid "{} downloaded"
+msgstr "{} téléchargés"
+
+msgid "{} available"
+msgstr "{} disponibles"
+
+msgid "Earlier downloads"
+msgstr "Téléchargements antérieurs"
+
+msgid "Open file"
+msgstr "Ouvrir le fichier"
+
+msgid "File missing"
+msgstr "Fichier introuvable"
+
+msgid "No downloads yet."
+msgstr "Aucun téléchargement."
+
+msgid "Clear download history?"
+msgstr "Effacer l’historique des téléchargements ?"
+
+msgid "Clear fetch history?"
+msgstr "Effacer l’historique des recherches ?"
+
+msgid "Buy Me a Coffee"
+msgstr "Offrez-moi un café"
+
+msgid "Support"
+msgstr "Soutenir"
+
+msgid "Scan the QR code or copy the address to support the project."
+msgstr "Scannez le code QR ou copiez l’adresse pour soutenir le projet."
+
+msgid "Network"
+msgstr "Réseau"
+
+msgid "Copy wallet address"
+msgstr "Copier l’adresse du portefeuille"
+
+msgid "Wallet address copied."
+msgstr "Adresse du portefeuille copiée."
+
+msgid "Could not copy wallet address."
+msgstr "Impossible de copier l’adresse du portefeuille."
+
+msgid "Free space"
+msgstr "Espace libre"
+
+msgid "Download folder usage"
+msgstr "Utilisation du dossier de téléchargement"
+
+msgid "Calculating…"
+msgstr "Calcul en cours…"
+
+msgid "{} total on drive"
+msgstr "{} au total sur le disque"
+
+msgid "{} files"
+msgstr "{} fichiers"
+
+msgid "Some files could not be read."
+msgstr "Certains fichiers n’ont pas pu être lus."
+
+msgid "Counts final files in the selected folder, including subfolders."
+msgstr "Compte les fichiers finaux du dossier sélectionné, sous-dossiers compris."
+
+msgid "Refresh"
+msgstr "Actualiser"
+
+msgid "Retry FFmpeg download"
+msgstr "Relancer le téléchargement de FFmpeg"
+
+msgid "Checking FFmpeg…"
+msgstr "Vérification de FFmpeg…"
+
+msgid "Downloading FFmpeg…"
+msgstr "Téléchargement de FFmpeg…"
+
+msgid "Installing FFmpeg…"
+msgstr "Installation de FFmpeg…"
+
+msgid "Fetch sessions"
+msgstr "Sessions de récupération"
+
+msgid "View fetch sessions"
+msgstr "Voir les sessions de récupération"
+
+msgid "{} fetch sessions"
+msgstr "{} sessions de récupération"
+
+msgid "1 fetch session"
+msgstr "1 session de récupération"
+
+msgid "All fetch sessions in this group will be removed. Downloaded files will remain in your folder."
+msgstr "Toutes les sessions de récupération de ce groupe seront supprimées. Les fichiers téléchargés resteront dans votre dossier."
+
+msgid "Zinc"
+msgstr "Zinc"
+
+msgid "Stone"
+msgstr "Pierre"
+
+msgid "Mauve"
+msgstr "Mauve"
+
+msgid "Mist"
+msgstr "Brume"
+
+msgid "Drive storage"
+msgstr "Stockage du disque"
+
+msgid "{}% used"
+msgstr "{}% utilisés"
+
+msgid "Storage capacity unavailable"
+msgstr "Capacité de stockage indisponible"
+
+msgid "Restart to apply renderer"
+msgstr "Redémarrer pour appliquer le moteur de rendu"
+
+msgid "Your renderer preference has been saved. Restart the app to apply it."
+msgstr "Votre préférence de rendu a été enregistrée. Redémarrez l’application pour l’appliquer."
+
+msgid "Restart will be available when the current operation finishes."
+msgstr "Le redémarrage sera disponible une fois l’opération en cours terminée."
+
+msgid "Restart later"
+msgstr "Redémarrer plus tard"
+
+msgid "Restart now"
+msgstr "Redémarrer maintenant"
+
+msgid "Could not save the renderer preference. Please try again."
+msgstr "Impossible d’enregistrer la préférence de rendu. Veuillez réessayer."
+
+msgid "Could not restart the app. Please try again."
+msgstr "Impossible de redémarrer l’application. Veuillez réessayer."
+
+msgid "GIF conversion mode"
+msgstr "Mode de conversion GIF"
+
+msgid "GIF resolution"
+msgstr "Résolution GIF"
+
+msgid "Fast"
+msgstr "Rapide"
+
+msgid "Better"
+msgstr "Meilleur"
+
+msgid "High (800px)"
+msgstr "Haute (800px)"
+
+msgid "Medium (600px)"
+msgstr "Moyenne (600px)"
+
+msgid "Low (400px)"
+msgstr "Basse (400px)"
+
+msgid "Fast keeps the source frame rate."
+msgstr "Rapide conserve la fréquence d’images de la source."
+
+msgid "Better uses an optimized color palette."
+msgstr "Meilleur utilise une palette de couleurs optimisée."
+
+msgid "{} FPS"
+msgstr "{} FPS"
+
+msgid "Select filter"
+msgstr "Sélectionner le filtre"
+
+msgid "Deselect filter"
+msgstr "Désélectionner le filtre"
+
+msgid "All posts"
+msgstr "Toutes les publications"
+
+msgid "Originals"
+msgstr "Originales"
+
+msgid "Post type"
+msgstr "Type de publication"
+
+msgid "Download selected ({})"
+msgstr "Télécharger la sélection ({})"
+
+msgid "Download retries"
+msgstr "Tentatives de téléchargement"
+
+msgid "Installed"
+msgstr "Installé"
+
+msgid "Not installed"
+msgstr "Non installé"
+
+msgid "Version unknown"
+msgstr "Version inconnue"
+
+msgid "Latest"
+msgstr "Dernière"
+
+msgid "Not checked"
+msgstr "Non vérifié"
+
+msgid "Updates are installed in the portable data folder."
+msgstr "Les mises à jour sont installées dans le dossier de données portable."
+
+msgid "Check for updates"
+msgstr "Rechercher des mises à jour"
+
+msgid "Install latest xtractor"
+msgstr "Installer le dernier xtractor"
+
+msgid "Download xtractor"
+msgstr "Télécharger xtractor"
+
+msgid "Checking xtractor updates…"
+msgstr "Recherche de mises à jour de xtractor…"
+
+msgid "Xtractor release available."
+msgstr "Une version de xtractor est disponible."
+
+msgid "Xtractor is up to date."
+msgstr "Xtractor est à jour."
+
+msgid "Preparing xtractor update…"
+msgstr "Préparation de la mise à jour de xtractor…"
+
+msgid "Downloading xtractor…"
+msgstr "Téléchargement de xtractor…"
+
+msgid "Installing xtractor…"
+msgstr "Installation de xtractor…"
+
+msgid "Xtractor updated successfully."
+msgstr "Xtractor a été mis à jour."
+
+msgid "Could not check xtractor updates. Please try again."
+msgstr "Impossible de rechercher les mises à jour de xtractor. Veuillez réessayer."
+
+msgid "Could not update xtractor. Your previous binary is preserved. Please try again."
+msgstr "Impossible de mettre à jour xtractor. Le programme précédent est conservé. Veuillez réessayer."
+
+msgid "Could not install xtractor. Please try again."
+msgstr "Impossible d’installer xtractor. Veuillez réessayer."
+
+msgid "Fetch options"
+msgstr "Options de récupération"
+
+msgid "Batch accounts"
+msgstr "Lot de comptes"
+
+msgid "Account list"
+msgstr "Liste des comptes"
+
+msgid "One handle or profile URL per line. Up to 100 accounts; duplicates are removed."
+msgstr "Un identifiant ou une URL de profil par ligne. Jusqu’à 100 comptes ; les doublons sont supprimés."
+
+msgid "Date range"
+msgstr "Plage de dates"
+
+msgid "Search posts from an account within a date range."
+msgstr "Rechercher les publications d’un compte dans une plage de dates."
+
+msgid "Start date"
+msgstr "Date de début"
+
+msgid "End date"
+msgstr "Date de fin"
+
+msgid "Fetch pending"
+msgstr "Récupérer les comptes en attente"
+
+msgid "Stop batch"
+msgstr "Arrêter le lot"
+
+msgid "Reset queue"
+msgstr "Réinitialiser la file"
+
+msgid "Clear queue"
+msgstr "Vider la file"
+
+msgid "View results"
+msgstr "Voir les résultats"
+
+msgid "Queued"
+msgstr "En attente"
+
+msgid "Fetching"
+msgstr "Récupération"
+
+msgid "Completed"
+msgstr "Terminé"
+
+msgid "Incomplete"
+msgstr "Incomplet"
+
+msgid "Cancelled"
+msgstr "Annulé"
+
+msgid "Apply"
+msgstr "Appliquer"
+
+msgid "Enter a start date or an end date."
+msgstr "Saisir une date de début ou de fin."
+
+msgid "Use valid dates in YYYY-MM-DD format."
+msgstr "Utiliser des dates valides au format YYYY-MM-DD."
+
+msgid "The end date must not be before the start date."
+msgstr "La date de fin ne doit pas précéder la date de début."
+
+msgid "Date filters require a profile or media URL, not likes or replies."
+msgstr "Les filtres de dates nécessitent une URL de profil ou de médias, pas de likes ou de réponses."
+
+msgid "Use an @handle or an X/Twitter profile URL."
+msgstr "Utiliser un @identifiant ou une URL de profil X/Twitter."
+
+msgid "Batch accounts require profile, media, likes, or replies URLs."
+msgstr "Les lots nécessitent des URL de profil, de médias, de likes ou de réponses."
+
+msgid "Use a valid X/Twitter account handle."
+msgstr "Utiliser un identifiant X/Twitter valide."
+
+msgid "Use at most 100 accounts in one batch."
+msgstr "Utiliser au maximum 100 comptes par lot."
+
+msgid "Enter at least one account for the batch."
+msgstr "Saisir au moins un compte pour le lot."
+
+msgid "Other files"
+msgstr "Autres fichiers"
+
+msgid "Enter full screen"
+msgstr "Passer en plein écran"
+
+msgid "Exit full screen"
+msgstr "Quitter le plein écran"
+
+msgid "Zoom in"
+msgstr "Zoom avant"
+
+msgid "Zoom out"
+msgstr "Zoom arrière"
+
+msgid "Fit to screen"
+msgstr "Adapter à l’écran"
+
+msgid "Media zoom"
+msgstr "Zoom du média"
+
+msgid "Media canvas"
+msgstr "Zone du média"
+
+msgid "Post details"
+msgstr "Détails de la publication"
+
+msgid "Hide details"
+msgstr "Masquer les détails"
+
+msgid "Show details"
+msgstr "Afficher les détails"
+
+msgid "Jump to top"
+msgstr "Retour en haut"
+
+msgid "Xtractor is required to use this app. Download it to continue."
+msgstr "Xtractor est nécessaire pour utiliser cette application. Téléchargez-le pour continuer."
+
+msgid "Downloading…"
+msgstr "Téléchargement…"
+
+msgid "Download"
+msgstr "Télécharger"
+
+msgid "Back to Home"
+msgstr "Retour à l’accueil"
+
+msgid "Forward to results"
+msgstr "Avancer vers les résultats"
+
+msgid "Single"
+msgstr "Unique"
+
+msgid "Batch"
+msgstr "Lot"
+
+msgid "Batch account list"
+msgstr "Liste des comptes du lot"
+
+msgid "Update queue"
+msgstr "Mettre à jour la file"
+
+msgid "Edit accounts"
+msgstr "Modifier les comptes"
+
+msgid "Open a result to inspect it. Back returns to this queue."
+msgstr "Ouvrez un résultat pour le consulter. Retour vous ramène à cette file."
+
+msgid "Back to batch"
+msgstr "Retour au lot"
+
+msgid "Batch results"
+msgstr "Résultats du lot"
+
+msgid "Saved batch result is no longer available. Reset the queue to fetch it again."
+msgstr "Le résultat enregistré du lot n’est plus disponible. Réinitialisez la file pour le récupérer à nouveau."
+
+msgid "Fetch profiles from the batch queue. These options apply to every account in the queue."
+msgstr "Récupérez les profils de la file du lot. Ces options s’appliquent à tous les comptes de la file."
+
+msgid "Stop each account after reaching saved data. Turn off for a full fetch. Reposts always use a full fetch."
+msgstr "Arrêter chaque compte une fois les données enregistrées atteintes. Désactivez pour une récupération complète. Les republications sont toujours récupérées en totalité."
+
+msgid "Library"
+msgstr "Bibliothèque"
+
+msgid "Refresh library"
+msgstr "Actualiser la bibliothèque"
+
+msgid "Search library"
+msgstr "Rechercher dans la bibliothèque"
+
+msgid "Open library account"
+msgstr "Ouvrir le compte de la bibliothèque"
+
+msgid "Refetch"
+msgstr "Récupérer à nouveau"
+
+msgid "Back to library"
+msgstr "Retour à la bibliothèque"
+
+msgid "Download pending"
+msgstr "Télécharger les éléments restants"
+
+msgid "File list"
+msgstr "Liste des fichiers"
+
+msgid "Available"
+msgstr "Disponible"
+
+msgid "Not downloaded"
+msgstr "Non téléchargé"
+
+msgid "Download again"
+msgstr "Télécharger à nouveau"
+
+msgid "Downloaded accounts will appear here."
+msgstr "Les comptes téléchargés apparaîtront ici."
+
+msgid "No accounts match this search."
+msgstr "Aucun compte ne correspond à cette recherche."
+
+msgid "Loading library…"
+msgstr "Chargement de la bibliothèque…"
+
+msgid "Downloading library media…"
+msgstr "Téléchargement des médias de la bibliothèque…"
+
+msgid "Updating library account…"
+msgstr "Mise à jour du compte de la bibliothèque…"
+
+msgid "{} library files downloaded."
+msgstr "{} fichiers de la bibliothèque téléchargés."
+
+msgid "Accounts"
+msgstr "Comptes"
+
+msgid "Loading history…"
+msgstr "Chargement de l’historique…"
+
+msgid "Loading media…"
+msgstr "Chargement des médias…"
+
+msgid "Could not load saved media."
+msgstr "Impossible de charger les médias enregistrés."
+
+msgid "Preparing downloads…"
+msgstr "Préparation des téléchargements…"
+
+msgid "Fetch pacing"
+msgstr "Cadence de récupération"
+
+msgid "Waits after each fetch page before requesting the next one, also between batch accounts and on retries. 0 disables it."
+msgstr "Attend après chaque page récupérée avant de demander la suivante, y compris entre les comptes d’un lot et lors des nouvelles tentatives. 0 désactive l’attente."
+
+msgid "Delay between fetch pages (ms)"
+msgstr "Délai entre les pages (ms)"
+
+msgid "Random extra fetch delay (ms)"
+msgstr "Délai aléatoire supplémentaire de récupération (ms)"
+
+msgid "If fetches get rate limited, start around 2000 ms with 1000 ms extra."
+msgstr "Si les récupérations atteignent la limite de requêtes, commencez vers 2000 ms avec 1000 ms supplémentaires."
+
+msgid "Enter whole numbers from 0 to 3600000 ms."
+msgstr "Saisissez des nombres entiers de 0 à 3600000 ms."
+
+msgid "Switch tokens when rate limited"
+msgstr "Changer de jeton en cas de limite de requêtes"
+
+msgid "When X rate limits a fetch, continue with the next saved token that is not invalid or cooling down. That token becomes the active one."
+msgstr "Quand X limite une récupération, continue avec le jeton enregistré suivant qui n’est ni invalide ni en attente. Ce jeton devient le jeton actif."
+
+msgid "New"
+msgstr "Nouveau"
+
+msgid "Convert downloaded GIFs"
+msgstr "Convertir les GIF téléchargés"
+
+msgid "Convert {} GIF MP4 files from this download batch."
+msgstr "Convertir {} fichiers MP4 de GIF de ce lot de téléchargements."
+
+msgid "Conversion mode"
+msgstr "Mode de conversion"
+
+msgid "Resolution"
+msgstr "Résolution"
+
+msgid "Keep original MP4 files"
+msgstr "Conserver les fichiers MP4 d’origine"
+
+msgid "Downloads will list both the GIF and its original MP4."
+msgstr "Les téléchargements afficheront à la fois le GIF et son MP4 d’origine."
+
+msgid "Original MP4 files are removed only after conversion and history saving succeed."
+msgstr "Les fichiers MP4 d’origine ne sont supprimés qu’une fois la conversion et l’enregistrement de l’historique réussis."
+
+msgid "Convert"
+msgstr "Convertir"
+
+msgid "Convert GIFs"
+msgstr "Convertir les GIF"
+
+msgid "{} GIF MP4 files"
+msgstr "{} fichiers MP4 de GIF"
+
+msgid "Stop"
+msgstr "Arrêter"
+
+msgid "Post date/time use UTC. Date uses the download date. Unknown post dates use unknown. The extension is added automatically."
+msgstr "La date et l’heure de publication sont en UTC. La date est celle du téléchargement. Une date de publication inconnue donne unknown. L’extension est ajoutée automatiquement."
+
+msgid "Fetch order"
+msgstr "Ordre de récupération"
+
+msgid "Newest first"
+msgstr "Plus récents d’abord"
+
+msgid "Oldest first"
+msgstr "Plus anciens d’abord"
+
+msgid "Grid view"
+msgstr "Vue en grille"
+
+msgid "List view"
+msgstr "Vue en liste"
+
+msgid "Diagnostics"
+msgstr "Diagnostic"
+
+msgid "Session logs are stored in the portable data folder."
+msgstr "Les journaux de session sont stockés dans le dossier de données portable."
+
+msgid "Open logs"
+msgstr "Ouvrir les journaux"
+
+msgid "Copy error details"
+msgstr "Copier les détails de l’erreur"
+
+msgid "Error details copied."
+msgstr "Détails de l’erreur copiés."
+
+msgid "Could not copy error details."
+msgstr "Impossible de copier les détails de l’erreur."
+
+msgid "Could not open the logs folder."
+msgstr "Impossible d’ouvrir le dossier des journaux."
+
+msgid "The saved batch queue could not be restored. Its file has been preserved."
+msgstr "La file du lot enregistrée n’a pas pu être restaurée. Son fichier a été conservé."
+
+msgid "Download organization and limits"
+msgstr "Organisation et limites des téléchargements"
+
+msgid "Separate media folders"
+msgstr "Dossiers de médias séparés"
+
+msgid "Store media in Image, Video and GIF subfolders inside each account folder."
+msgstr "Stocker les médias dans les sous-dossiers Image, Video et GIF de chaque dossier de compte."
+
+msgid "Total speed limit (KiB/s)"
+msgstr "Limite de vitesse totale (KiB/s)"
+
+msgid "Delay between requests (ms)"
+msgstr "Délai entre les requêtes (ms)"
+
+msgid "0 disables the limit. The speed budget is shared by parallel downloads."
+msgstr "0 désactive la limite. Le débit alloué est partagé entre les téléchargements parallèles."
+
+msgid "Cancel selection"
+msgstr "Annuler la sélection"
+
+msgid "Select accounts"
+msgstr "Sélectionner des comptes"
+
+msgid "Select visible"
+msgstr "Sélectionner les visibles"
+
+msgid "Update selected ({})"
+msgstr "Mettre à jour la sélection ({})"
+
+msgid "Each account keeps its saved fetch filters."
+msgstr "Chaque compte conserve ses filtres de récupération enregistrés."
+
+msgid "Embed post metadata"
+msgstr "Intégrer les métadonnées de la publication"
+
+msgid "Write the author, post date, text and URL into JPG, PNG and MP4 metadata."
+msgstr "Écrire l’auteur, la date, le texte et l’URL de la publication dans les métadonnées JPG, PNG et MP4."
+
+msgid "ExifTool is downloaded into the portable data folder when missing. Applies to new JPG, PNG and MP4 downloads; converted GIFs are excluded."
+msgstr "ExifTool est téléchargé dans le dossier de données portable s’il est absent. S’applique aux nouveaux téléchargements JPG, PNG et MP4 ; les GIF convertis sont exclus."
+
+msgid "All groups"
+msgstr "Tous les groupes"
+
+msgid "Group"
+msgstr "Groupe"
+
+msgid "Tags, separated by commas"
+msgstr "Étiquettes, séparées par des virgules"
+
+msgid "Assign group and tags"
+msgstr "Attribuer un groupe et des étiquettes"
+
+msgid "Replace labels for selected accounts. Empty fields clear existing labels."
+msgstr "Remplace les libellés des comptes sélectionnés. Les champs vides effacent les libellés existants."
+
+msgid "Filter group"
+msgstr "Filtrer par groupe"
+
+msgid "Export accounts TXT"
+msgstr "Exporter les comptes en TXT"
+
+msgid "Account groups and tags saved."
+msgstr "Groupes et étiquettes des comptes enregistrés."
+
+msgid "Account list exported."
+msgstr "Liste des comptes exportée."
+
+msgid "No accounts to export."
+msgstr "Aucun compte à exporter."
+
+msgid "Group names must be at most 64 characters."
+msgstr "Les noms de groupe ne doivent pas dépasser 64 caractères."
+
+msgid "Tags must be at most 40 characters."
+msgstr "Les étiquettes ne doivent pas dépasser 40 caractères."
+
+msgid "Use at most 16 tags per account."
+msgstr "Utilisez au maximum 16 étiquettes par compte."
+
+msgid "Select accounts first."
+msgstr "Sélectionnez d’abord des comptes."
+
+msgid "Network timeouts"
+msgstr "Délais d’expiration réseau"
+
+msgid "Fetch page timeout (seconds)"
+msgstr "Délai d’expiration par page récupérée (secondes)"
+
+msgid "HTTP read timeout (seconds)"
+msgstr "Délai d’expiration de lecture HTTP (secondes)"
+
+msgid "5–3600 seconds. HTTP applies to downloads, previews and thumbnails."
+msgstr "5–3600 secondes. Le délai HTTP s’applique aux téléchargements, aux aperçus et aux miniatures."
+
+msgid "Enter timeout values from 5 to 3600 seconds."
+msgstr "Saisissez des délais d’expiration de 5 à 3600 secondes."
+
+msgid "Application and tool updates"
+msgstr "Mises à jour de l’application et des outils"
+
+msgid "Checking…"
+msgstr "Vérification…"
+
+msgid "Application"
+msgstr "Application"
+
+msgid "Update available"
+msgstr "Mise à jour disponible"
+
+msgid "Up to date"
+msgstr "À jour"
+
+msgid "Installed version is newer than the published release"
+msgstr "La version installée est plus récente que la version publiée"
+
+msgid "Version could not be compared"
+msgstr "Impossible de comparer la version"
+
+msgid "Open release"
+msgstr "Voir la version"
+
+msgid "View logs"
+msgstr "Voir les journaux"
+
+msgid "Session logs"
+msgstr "Journaux de session"
+
+msgid "Session"
+msgstr "Session"
+
+msgid "Session log contents"
+msgstr "Contenu du journal de session"
+
+msgid "Export log"
+msgstr "Exporter le journal"
+
+msgid "Random extra delay (ms)"
+msgstr "Délai aléatoire supplémentaire (ms)"
+
+msgid "Adds a random 0 to this many milliseconds between download requests, including retries. 0 disables jitter."
+msgstr "Ajoute un délai aléatoire de 0 à ce nombre de millisecondes entre les requêtes de téléchargement, nouvelles tentatives comprises. 0 désactive la variation aléatoire."
+
+msgid "Showing the latest 256 KiB. Export saves the full session log."
+msgstr "Affichage des 256 derniers KiB. L’exportation enregistre le journal de session complet."
+
+msgid "No session logs yet."
+msgstr "Aucun journal de session pour le moment."
+
+msgid "This session log is empty."
+msgstr "Ce journal de session est vide."
+
+msgid "Displayed log copied."
+msgstr "Journal affiché copié."
+
+msgid "Session log exported."
+msgstr "Journal de session exporté."
+
+msgid "Enter whole numbers: speed 0–1048576 KiB/s, delay/jitter 0–3600000 ms."
+msgstr "Saisissez des nombres entiers : vitesse 0–1048576 KiB/s, délai/variation 0–3600000 ms."
+
+msgid "Merged archive"
+msgstr "Archive fusionnée"
+
+msgid "Media types"
+msgstr "Types de médias"
+
+msgid "Choose one or more media types. Result filters can also be combined."
+msgstr "Choisissez un ou plusieurs types de médias. Les filtres de résultats peuvent aussi être combinés."
+
+msgid "Show text-only posts as cards and save them as UTF-8 TXT files."
+msgstr "Afficher les publications en texte seul sous forme de cartes et les enregistrer en fichiers TXT UTF-8."
+
+msgid "Download text"
+msgstr "Télécharger le texte"
+
+msgid "Select at least one media type or enable text posts."
+msgstr "Sélectionnez au moins un type de média ou activez les publications en texte seul."
+
+msgid "Manual proxy"
+msgstr "Proxy manuel"
+
+msgid "Proxy URL"
+msgstr "URL du proxy"
+
+msgid "Proxy settings saved."
+msgstr "Paramètres du proxy enregistrés."
+
+msgid "Update / Reinstall FFmpeg"
+msgstr "Mettre à jour / Réinstaller FFmpeg"
+
+msgid "Update / Reinstall ExifTool"
+msgstr "Mettre à jour / Réinstaller ExifTool"
+
+msgid "Install the latest tools in the portable data folder. Existing system installations are preserved."
+msgstr "Installe les dernières versions des outils dans le dossier de données portable. Les installations système existantes sont conservées."
+
+msgid "HTTP, HTTPS, SOCKS5 and SOCKS5H. Empty uses the system/environment proxy. Local preview traffic stays local."
+msgstr "HTTP, HTTPS, SOCKS5 et SOCKS5H. Si vide, le proxy du système/de l’environnement est utilisé. Le trafic d’aperçu local reste local."
+
+msgid "Enter a full HTTP, HTTPS, SOCKS5 or SOCKS5H proxy URL."
+msgstr "Saisissez une URL de proxy HTTP, HTTPS, SOCKS5 ou SOCKS5H complète."
+
+msgid "Use an HTTP, HTTPS, SOCKS5 or SOCKS5H proxy URL without a path, query or fragment."
+msgstr "Utilisez une URL de proxy HTTP, HTTPS, SOCKS5 ou SOCKS5H sans chemin, requête ni fragment."
+
+msgid "A SOCKS proxy requires a port."
+msgstr "Un proxy SOCKS nécessite un port."
+
+msgid "Alt text"
+msgstr "Texte alternatif"
+
+msgid "Quotes"
+msgstr "Citations"
+
+msgid "Bookmarks"
+msgstr "Signets"
+
+msgid "Group color"
+msgstr "Couleur du groupe"
+
+msgid "Default color"
+msgstr "Couleur par défaut"
+
+msgid "Choose a valid group color."
+msgstr "Choisissez une couleur de groupe valide."
+
+msgid "Live: On"
+msgstr "Temps réel : activé"
+
+msgid "Live: Off"
+msgstr "Temps réel : désactivé"
+
+msgid "Auto-scroll: On"
+msgstr "Défilement auto : activé"
+
+msgid "Auto-scroll: Off"
+msgstr "Défilement auto : désactivé"
+
+msgid "Export errors"
+msgstr "Exporter les erreurs"
+
+msgid "Live refreshes every second. Copy uses the displayed text."
+msgstr "Le temps réel actualise l’affichage toutes les secondes. La copie reprend le texte affiché."
+
+msgid "Notify about updates on startup"
+msgstr "Signaler les mises à jour au démarrage"
+
+msgid "Check for a new stable application release when the app opens."
+msgstr "Rechercher une nouvelle version stable de l’application à son ouverture."
+
+msgid "Later"
+msgstr "Plus tard"
+
+msgid "Version {} is available. Open the release page to download it."
+msgstr "La version {} est disponible. Ouvrez la page de la version pour la télécharger."
+
+msgid "Quick refresh"
+msgstr "Actualisation rapide"
+
+msgid "Stop after reaching saved data. Turn off for a full fetch. Reposts and private lists always use a full fetch."
+msgstr "Arrêter une fois les données enregistrées atteintes. Désactivez pour une récupération complète. Les republications et les listes privées sont toujours récupérées en totalité."
+
+msgid "Choose 1–50 downloads, or Auto: images 8, video/GIF 3, mixed 10."
+msgstr "Choisissez de 1 à 50 téléchargements, ou Auto : images 8, vidéo/GIF 3, mixte 10."
+
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Check downloaded files"
+msgstr "Vérifier les fichiers téléchargés"
+
+msgid "Quick checks presence and recorded size. Deep also compares SHA-256. Older files without a checksum remain unverified."
+msgstr "La vérification rapide contrôle la présence et la taille enregistrée. La vérification approfondie compare aussi le SHA-256. Les anciens fichiers sans somme de contrôle restent non vérifiés."
+
+msgid "Quick check"
+msgstr "Vérification rapide"
+
+msgid "Deep check"
+msgstr "Vérification approfondie"
+
+msgid "Check files"
+msgstr "Vérifier les fichiers"
+
+msgid "Empty file"
+msgstr "Fichier vide"
+
+msgid "Size mismatch"
+msgstr "Taille différente"
+
+msgid "Restore database backup?"
+msgstr "Restaurer la sauvegarde de la base de données ?"
+
+msgid "Restore"
+msgstr "Restaurer"
+
+msgid "This replaces current history, account labels and download records. Media files and authentication settings stay as they are. A recovery backup is created first."
+msgstr "Cette opération remplace l’historique actuel, les libellés des comptes et les enregistrements de téléchargement. Les fichiers médias et les paramètres d’authentification restent inchangés. Une sauvegarde de récupération est d’abord créée."
+
+msgid "Data and file checks"
+msgstr "Vérification des données et des fichiers"
+
+msgid "Back up history, account labels and download records. Downloaded media and auth tokens are not included."
+msgstr "Sauvegarder l’historique, les libellés des comptes et les enregistrements de téléchargement. Les médias téléchargés et les jetons d’authentification ne sont pas inclus."
+
+msgid "Check downloads"
+msgstr "Vérifier les téléchargements"
+
+msgid "Backup database"
+msgstr "Sauvegarder la base de données"
+
+msgid "Restore backup"
+msgstr "Restaurer une sauvegarde"
+
+msgid "Working on database backup…"
+msgstr "Traitement de la sauvegarde de la base de données…"
+
+msgid "Search accounts"
+msgstr "Rechercher des comptes"
+
+msgid "Name or username"
+msgstr "Nom ou nom d’utilisateur"
+
+msgid "Searching…"
+msgstr "Recherche en cours…"
+
+msgid "Search"
+msgstr "Rechercher"
+
+msgid "{} followers"
+msgstr "{} abonnés"
+
+msgid "Protected"
+msgstr "Protégé"
+
+msgid "Search for an account by name or username."
+msgstr "Recherchez un compte par nom ou nom d’utilisateur."
+
+msgid "Cut"
+msgstr "Couper"
+
+msgid "Paste"
+msgstr "Coller"
+
+msgid "Select all"
+msgstr "Tout sélectionner"
+
+msgid "Database backup created."
+msgstr "Sauvegarde de la base de données créée."
+
+msgid "Database restored. A recovery backup was saved in the portable backups folder."
+msgstr "Base de données restaurée. Une sauvegarde de récupération a été enregistrée dans le dossier de sauvegardes portable."
+
+msgid "Click an account to fill its username in Home."
+msgstr "Cliquez sur un compte pour insérer son nom d’utilisateur sur la page d’accueil."
+
+msgid "Close account search"
+msgstr "Fermer la recherche de comptes"
+
+msgid "Close fetch options"
+msgstr "Fermer les options de récupération"
+
+msgid "Yellow"
+msgstr "Jaune"
+
+msgid "Lime"
+msgstr "Vert citron"
+
+msgid "Fuchsia"
+msgstr "Fuchsia"
+
+msgid "Gray"
+msgstr "Gris"
+
+msgid "Neutral"
+msgstr "Neutre"
+
+msgid "Olive"
+msgstr "Olive"
+
+msgid "Taupe"
+msgstr "Taupe"
+
+msgid "Shade"
+msgstr "Ombre"
+
+msgid "Fetch source"
+msgstr "Source de récupération"
+
+msgid "Public · Profile / URL"
+msgstr "Public · Profil / URL"
+
+msgid "Private · My Likes"
+msgstr "Privé · Mes J’aime"
+
+msgid "Private · My Bookmarks"
+msgstr "Privé · Mes signets"
+
+msgid "Fetch Likes from the account signed in with your auth_token. Its username is detected automatically."
+msgstr "Récupérez les J’aime du compte connecté avec votre auth_token. Son nom d’utilisateur est détecté automatiquement."
+
+msgid "Bookmarks are private to the account signed in with your auth_token. No username is needed."
+msgstr "Les signets sont propres au compte connecté avec votre auth_token. Aucun nom d’utilisateur n’est nécessaire."
+
+msgid "Enter a profile, media, or search URL in Home. Protected posts require access from the account signed in with your auth_token."
+msgstr "Saisissez une URL de profil, de médias ou de recherche sur la page d’accueil. Les publications protégées nécessitent un accès depuis le compte connecté avec votre auth_token."
+
+msgid "Set auth_token in Settings before fetching. Private lists cannot use batch accounts or date filters."
+msgstr "Définissez l’auth_token dans les paramètres avant de récupérer. Les listes privées ne peuvent utiliser ni les lots de comptes ni les filtres de dates."
+
+msgid "Private lists use a full fetch, so Quick refresh is unavailable."
+msgstr "Les listes privées utilisent une récupération complète : l’actualisation rapide n’est donc pas disponible."
+
+msgid "Fetch your Likes using the account signed in with auth_token."
+msgstr "Récupérez vos J’aime avec le compte connecté via l’auth_token."
+
+msgid "Fetch your private Bookmarks using the account signed in with auth_token."
+msgstr "Récupérez vos signets privés avec le compte connecté via l’auth_token."
+
+msgid "Fetch my Likes"
+msgstr "Récupérer mes J’aime"
+
+msgid "Fetch my Bookmarks"
+msgstr "Récupérer mes signets"
+
+msgid "Reset defaults"
+msgstr "Rétablir les valeurs par défaut"
+
+msgid "Restore preferences"
+msgstr "Restaurer les préférences"
+
+msgid "Reset all preferences"
+msgstr "Réinitialiser toutes les préférences"
+
+msgid "Reset all preferences to defaults. Keeps auth_token, history, account labels, tools and downloaded files."
+msgstr "Rétablit toutes les préférences par défaut. Conserve l’auth_token, l’historique, les libellés des comptes, les outils et les fichiers téléchargés."
+
+msgid "Use portable Downloads folder"
+msgstr "Utiliser le dossier Downloads portable"
+
+msgid "Reset fetch options"
+msgstr "Réinitialiser les options de récupération"
+
+msgid "Default settings restored."
+msgstr "Paramètres par défaut restaurés."
+
+msgid "Could not save default settings. Please try again."
+msgstr "Impossible d’enregistrer les paramètres par défaut. Veuillez réessayer."
+
+msgid "Could not prepare the portable Downloads folder."
+msgstr "Impossible de préparer le dossier Downloads portable."
+
+msgid "Save your X auth_token locally. Up to 10 previous tokens are kept in the portable config.json."
+msgstr "Enregistrez votre auth_token X localement. Jusqu’à 10 jetons précédents sont conservés dans le config.json portable."
+
+msgid "Active token"
+msgstr "Jeton actif"
+
+msgid "Check active token"
+msgstr "Vérifier le jeton actif"
+
+msgid "Previous auth_tokens"
+msgstr "auth_token précédents"
+
+msgid "Check a previous token, use it as the active token, or remove it from local history."
+msgstr "Vérifiez un jeton précédent, utilisez-le comme jeton actif ou retirez-le de l’historique local."
+
+msgid "Valid"
+msgstr "Valide"
+
+msgid "Invalid / expired"
+msgstr "Invalide / expiré"
+
+msgid "Temporary error — check again"
+msgstr "Erreur temporaire — vérifiez à nouveau"
+
+msgid "Could not determine validity"
+msgstr "Impossible de déterminer la validité"
+
+msgid "Last checked"
+msgstr "Dernière vérification"
+
+msgid "Check"
+msgstr "Vérifier"
+
+msgid "Use"
+msgstr "Utiliser"
+
+msgid "Remove from token history"
+msgstr "Retirer de l’historique des jetons"
+
+msgid "Could not save authentication settings."
+msgstr "Impossible d’enregistrer les paramètres d’authentification."
+
+msgid "Account profile"
+msgstr "Profil du compte"
+
+msgid "Cancel"
+msgstr "Annuler"
+
+msgid "Close"
+msgstr "Fermer"
+
+msgid "Close session logs"
+msgstr "Fermer les journaux de session"
+
+msgid "Copy"
+msgstr "Copier"
+
+msgid "GitHub repository"
+msgstr "Dépôt GitHub"
+
+msgid "Joined"
+msgstr "Inscrit"
+
+msgid "Next"
+msgstr "Suivant"
+
+msgid "OpenGL (compatibility)"
+msgstr "OpenGL (compatibilité)"
+
+msgid "Ready"
+msgstr "Prêt"
+
+msgid "Result order"
+msgstr "Ordre des résultats"
+
+msgid "X/Twitter URL or username"
+msgstr "URL X/Twitter ou nom d’utilisateur"
+
+msgid "media found"
+msgstr "médias trouvés"
+
+msgid "new"
+msgstr "nouveaux"
+
+msgid "Independent open-source project, not affiliated with or endorsed by X Corp. Media is downloaded directly from X to your device. You are responsible for how you use it."
+msgstr "Projet open source indépendant, non affilié à X Corp. ni approuvé par X Corp. Les médias sont téléchargés directement depuis X sur votre appareil. Vous êtes responsable de l’usage que vous en faites."
+
+msgid "Preview banner"
+msgstr "Aperçu de la bannière"
+
+msgid "Banner preview"
+msgstr "Aperçu de la bannière"
+
+msgid "URL"
+msgstr "URL"
+
+msgid "No fetches match this filter."
+msgstr "Aucune récupération ne correspond à ce filtre."
+
+msgid "{} selected"
+msgstr "{} sélectionnés"
+
+msgid "Copy to folder…"
+msgstr "Copier vers un dossier…"
+
+msgid "Delete files"
+msgstr "Supprimer les fichiers"
+
+msgid "Clear selection"
+msgstr "Effacer la sélection"
+
+msgid "Convert selected GIFs ({})"
+msgstr "Convertir les GIF sélectionnés ({})"
+
+msgid "Convert {} selected GIF MP4 files."
+msgstr "Convertir {} fichiers MP4 GIF sélectionnés."
+
+msgid "Delete {} files from disk?"
+msgstr "Supprimer {} fichiers du disque ?"
+
+msgid "The selected files are permanently deleted from your folder. They stay in the library as missing files and can be downloaded again."
+msgstr "Les fichiers sélectionnés sont définitivement supprimés de votre dossier. Ils restent dans la bibliothèque comme fichiers manquants et peuvent être téléchargés à nouveau."
+
+msgid "Deleting library files…"
+msgstr "Suppression des fichiers de la bibliothèque…"
+
+msgid "Copying library files…"
+msgstr "Copie des fichiers de la bibliothèque…"
+
+msgid "{} library files deleted."
+msgstr "{} fichiers de la bibliothèque supprimés."
+
+msgid "{} library files copied."
+msgstr "{} fichiers de la bibliothèque copiés."
+
+msgid "None of the selected files are on disk."
+msgstr "Aucun des fichiers sélectionnés n’est sur le disque."
+
+msgid "Loading original… please wait"
+msgstr "Chargement de l’original… veuillez patienter"
+
+msgid "Fit to width"
+msgstr "Adapter à la largeur"
+
+msgid "Preview avatar"
+msgstr "Aperçu de l’avatar"
+
+msgid "Avatar preview"
+msgstr "Aperçu de l’avatar"
+
+msgid "Click accounts to add them to the batch list, or click again to remove them."
+msgstr "Cliquez sur des comptes pour les ajouter à la liste du lot, ou cliquez à nouveau pour les retirer."
